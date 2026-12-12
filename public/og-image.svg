@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F7F6F2" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#DEDDD6" stroke-width="2" />
+  <text x="108" y="138" font-family="Inter, sans-serif" font-size="18" font-weight="500" letter-spacing="2" fill="#77766F">
+    SUSHANT JADHAV · SENIOR FULL-STACK DEVELOPER
+  </text>
+  <text x="108" y="268" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#242421">
+    I turn business ideas into
+  </text>
+  <text x="108" y="340" font-family="Georgia, serif" font-style="italic" font-size="60" fill="#242421">
+    digital products that actually work.
+  </text>
+  <text x="108" y="430" font-family="Inter, sans-serif" font-size="24" fill="#77766F">
+    10+ years building business platforms, SaaS, e-commerce and custom software.
+  </text>
+  <line x1="108" y1="490" x2="1092" y2="490" stroke="#DEDDD6" stroke-width="1.5" />
+  <text x="108" y="538" font-family="Inter, sans-serif" font-size="18" fill="#777F68">
+    Based in India · Working globally
+  </text>
+</svg>
+
