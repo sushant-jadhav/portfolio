@@ -16,21 +16,8 @@ export interface ProjectItem {
 
 export const primaryProjects: ProjectItem[] = [
   {
-    id: 'corpvenue',
-    index: '01',
-    name: 'CorpVenue',
-    url: 'https://corpvenue.com',
-    domain: 'corpvenue.com',
-    category: 'Corporate Events / Business Platform',
-    description:
-      'A corporate event ecosystem supporting businesses exploring venues, event services and related solutions.',
-    featured: true,
-    previewImage: '/projects/corpvenue.webp',
-    accentTone: '#EDEBE3',
-  },
-  {
     id: 'pettato',
-    index: '02',
+    index: '01',
     name: 'Pettato',
     url: 'https://pettato.com',
     domain: 'pettato.com',
@@ -42,8 +29,34 @@ export const primaryProjects: ProjectItem[] = [
     accentTone: '#EAECE5',
   },
   {
-    id: 'mice-corpvenue',
+    id: 'corpvenue',
+    index: '02',
+    name: 'CorpVenue',
+    url: 'https://corpvenue.com',
+    domain: 'corpvenue.com',
+    category: 'Corporate Events / Business Platform',
+    description:
+      'A corporate event ecosystem supporting businesses exploring venues, event services and related solutions.',
+    featured: true,
+    previewImage: '/projects/corpvenue.webp',
+    accentTone: '#EDEBE3',
+  },
+  {
+    id: 'engagementify',
     index: '03',
+    name: 'Engagementify',
+    url: 'https://engagementify.com/',
+    domain: 'engagementify.com',
+    category: 'Digital Marketing / Growth Platform',
+    description:
+      'A digital marketing agency platform focused on SEO, paid acquisition, lead generation and high-converting web experiences for brands across India.',
+    featured: true,
+    previewImage: '/projects/engagementify.webp',
+    accentTone: '#EAECE8',
+  },
+  {
+    id: 'mice-corpvenue',
+    index: '04',
     name: 'MICE CorpVenue',
     url: 'https://micecorpvenue.com',
     domain: 'micecorpvenue.com',
@@ -56,7 +69,7 @@ export const primaryProjects: ProjectItem[] = [
   },
   {
     id: 'plinthdesk',
-    index: '04',
+    index: '05',
     name: 'Plinthdesk',
     url: 'https://plinthdesk.com',
     domain: 'plinthdesk.com',
@@ -67,24 +80,23 @@ export const primaryProjects: ProjectItem[] = [
     previewImage: '/projects/plinthdesk.webp',
     accentTone: '#E8EAE6',
   },
-  {
-    id: 'qwikqrscan',
-    index: '05',
-    name: 'QwikQRScan',
-    url: 'https://qwikqrscan.com',
-    domain: 'qwikqrscan.com',
-    category: 'Digital Product / QR Technology',
-    description: 'A digital product in the QR technology space.',
-    featured: true,
-    previewImage: '/projects/qwikqrscan.webp',
-    accentTone: '#EBEAE6',
-  },
 ];
 
 export const additionalProjects: ProjectItem[] = [
   {
-    id: 'wfe-corpvenue',
+    id: 'qwikqrscan',
     index: '06',
+    name: 'QwikQRScan',
+    url: 'https://qwikqrscan.com',
+    domain: 'qwikqrscan.com',
+    category: 'Digital Product / QR Technology',
+    featured: false,
+    previewImage: '/projects/qwikqrscan.webp',
+    accentTone: '#EBEAE6',
+  },
+  {
+    id: 'wfe-corpvenue',
+    index: '07',
     name: 'WFE – CorpVenue',
     url: 'https://wfe.corpvenue.com',
     domain: 'wfe.corpvenue.com',
@@ -95,7 +107,7 @@ export const additionalProjects: ProjectItem[] = [
   },
   {
     id: 'bookeventz',
-    index: '07',
+    index: '08',
     name: 'BookEventz',
     url: 'https://bookeventz.com',
     domain: 'bookeventz.com',
@@ -106,7 +118,7 @@ export const additionalProjects: ProjectItem[] = [
   },
   {
     id: 'corporate-home-and-kids',
-    index: '08',
+    index: '09',
     name: 'Home & Kids Corporate',
     url: 'https://corporate.homeandkidsproducts.com/',
     domain: 'corporate.homeandkidsproducts.com',
@@ -117,7 +129,7 @@ export const additionalProjects: ProjectItem[] = [
   },
   {
     id: 'crm-corpvenue',
-    index: '09',
+    index: '10',
     name: 'CRM – CorpVenue',
     url: 'https://crm.corpvenue.com',
     domain: 'crm.corpvenue.com',
@@ -128,7 +140,7 @@ export const additionalProjects: ProjectItem[] = [
   },
   {
     id: 'seo-corpvenue',
-    index: '10',
+    index: '11',
     name: 'SEO – CorpVenue',
     url: 'https://seo.corpvenue.com',
     domain: 'seo.corpvenue.com',
@@ -138,4 +150,3 @@ export const additionalProjects: ProjectItem[] = [
     accentTone: '#EAE9E4',
   },
 ];
-
